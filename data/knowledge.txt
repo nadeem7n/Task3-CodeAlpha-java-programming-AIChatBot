@@ -1,0 +1,24 @@
+hello=Welcome Nadeem! I'm your Java AI Assistant.
+hi=Hi! Nice to meet you.
+hey=Hello! Welcome.
+
+bye=Goodbye! Have a wonderful day.
+thanks=You're welcome.
+thank=You're welcome.
+
+java=Java is an Object-Oriented Programming language developed by Sun Microsystems and now maintained by Oracle.
+jvm=JVM stands for Java Virtual Machine.
+jre=JRE stands for Java Runtime Environment.
+jdk=JDK stands for Java Development Kit.
+
+oop=Object-Oriented Programming is a programming paradigm based on objects.
+inheritance=Inheritance allows one class to inherit another class.
+polymorphism=Polymorphism allows one interface to have multiple implementations.
+encapsulation=Encapsulation protects data by restricting direct access.
+abstraction=Abstraction hides implementation details.
+
+ai=Artificial Intelligence enables machines to think and learn.
+nlp=Natural Language Processing allows computers to understand human language.
+chatbot=A chatbot communicates with users through text or voice.
+
+codealpha=CodeAlpha provides internships in programming and software development.
